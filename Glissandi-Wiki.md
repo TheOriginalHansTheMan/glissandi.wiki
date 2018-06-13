@@ -2,6 +2,7 @@ Hey Reaper users, this is a glissandi script written in Lua using the cool GUI m
 You need to download the GUI independently and link to the correct installation location of the GUI,
 
 (first 6 lines of glissandi.lua)
+
 loadfile("C:/Users/J/Documents/REAPER Media/Scripts/Lokasenna_GUI-master/Core.lua")()
 
 loadfile("C:/Users/J/Documents/REAPER Media/Scripts/Lokasenna_GUI-master/Classes/Class - Slider.lua")()
@@ -15,6 +16,7 @@ loadfile("C:/Users/J/Documents/REAPER Media/Scripts/Lokasenna_GUI-master/Classes
 loadfile("C:/Users/J/Documents/REAPER Media/Scripts/Lokasenna_GUI-master/Classes/Class - Knob.lua")()
 
 (Replaced with the correct GUI installation path.) 
+
 loadfile("your path here/Lokasenna_GUI-master/Core.lua")()
 
 loadfile("your path here/Lokasenna_GUI-master/Classes/Class - Slider.lua")()
