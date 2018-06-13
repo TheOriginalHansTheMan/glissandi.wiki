@@ -3,16 +3,26 @@ You need to download the GUI independently and link to the correct installation 
 
 (first 6 lines of glissandi.lua)
 loadfile("C:/Users/J/Documents/REAPER Media/Scripts/Lokasenna_GUI-master/Core.lua")()
+
 loadfile("C:/Users/J/Documents/REAPER Media/Scripts/Lokasenna_GUI-master/Classes/Class - Slider.lua")()
+
 loadfile("C:/Users/J/Documents/REAPER Media/Scripts/Lokasenna_GUI-master/Classes/Class - Button.lua")()
+
 loadfile("C:/Users/J/Documents/REAPER Media/Scripts/Lokasenna_GUI-master/Classes/Class - Label.lua")()
+
 loadfile("C:/Users/J/Documents/REAPER Media/Scripts/Lokasenna_GUI-master/Classes/Class - Options.lua")()
+
 loadfile("C:/Users/J/Documents/REAPER Media/Scripts/Lokasenna_GUI-master/Classes/Class - Knob.lua")()
 
 (Replaced with the correct GUI installation path.) 
 loadfile("your path here/Lokasenna_GUI-master/Core.lua")()
+
 loadfile("your path here/Lokasenna_GUI-master/Classes/Class - Slider.lua")()
+
 loadfile("your path here/Lokasenna_GUI-master/Classes/Class - Button.lua")()
+
 loadfile("your path here/Lokasenna_GUI-master/Classes/Class - Label.lua")()
+
 loadfile("your path here/Lokasenna_GUI-master/Classes/Class - Options.lua")()
+
 loadfile("your path here/Lokasenna_GUI-master/Classes/Class - Knob.lua")()
